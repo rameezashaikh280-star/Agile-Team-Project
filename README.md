@@ -1,7 +1,7 @@
 # Agile Team mini project
 ## Project Description
 This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
-##team Members
+## team Members
 - Rameeza
 - Maryam
 ## Tools Used
